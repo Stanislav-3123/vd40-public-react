@@ -1,0 +1,287 @@
+.main {
+    @apply pt-24 sm:pt-[128px] w-full flex gap-20
+    flex-col sm:px-8 sm:py-32 sm:gap-[160px]
+}
+
+.main-title {
+    @apply flex p-4 w-full h-[375px] sm:min-h-[480px] relative
+}
+
+.main-title-text {
+    @apply uppercase text-white text-2xl font-bold mr-16
+    sm:text-[64px] sm:pr-[390px] sm:leading-[80px] sm:my-auto
+    lg:text-7xl lg:leading-[90px] lg:pr-[660px] lg:pl-[260px]
+    animate-flip-down animate-once animate-duration-1000 animate-delay-500 animate-ease-linear animate-normal
+}
+
+.title_img {
+    @apply absolute sm:w-[640px] w-[331px] h-[331px] sm:h-[640px] bottom-0
+    sm:right-0 right-[16px] animate-pulse animate-once animate-duration-1000 animate-delay-1000 animate-ease-linear animate-normal
+}
+
+.numbers {
+    @apply sm:flex sm:h-[310px] p-4 sm:pr-8 sm:pt-8 sm:pb-8 sm:pl-60 bg-back_lite text-white
+    relative z-[-1] sm:flex-col sm:gap-10 lg:px-[260px]
+}
+
+.numbers_img {
+    @apply absolute sm:w-[400px] w-[331px] h-[331px] sm:h-[400px] bottom-0 left-0 hidden sm:flex z-[-1]
+}
+
+.numbers-title {
+    @apply text-2xl sm:text-[32px] font-bold font-['Arial'] bg-back_lite bg-transparent
+}
+
+.numbers-section {
+    @apply flex flex-row flex-wrap sm:justify-between
+}
+
+.numbers-container {
+    @apply flex flex-col w-1/2 sm:w-[230px] sm:items-center sm:justify-start sm:gap-4
+}
+
+.numbers-count {
+    @apply text-[64px] font-bold bg-back_lite bg-transparent sm:text-8xl
+}
+
+.numbers-description {
+    @apply text-xl font-bold font-['Arial'] bg-back_lite bg-transparent sm:text-[32px] sm:self-start
+}
+
+.why-us {
+    @apply flex px-4 flex-col gap-4 text-white sm:h-fit sm:flex-row w-full
+}
+
+.why-us-title {
+    @apply text-2xl font-bold uppercase sm:w-[600px]
+    sm:text-[64px] sm:leading-[80px] sm:pr-[300px] sm:my-auto
+    lg:w-1/2 lg:pl-[260px]
+}
+
+.why-us-description {
+    @apply text-base font-bold font-['Arial'] leading-normal sm:w-[600px] sm:text-2xl
+}
+
+.dream-job {
+    @apply py-4 pl-4 flex flex-col gap-4 bg-back_lite justify-start items-start sm:h-fit sm:py-16
+    sm:px-8 sm:items-center relative
+}
+
+.dream-job-title {
+    @apply text-white text-2xl font-bold uppercase
+    bg-back_lite pr-12 sm:w-[600px] sm:text-center sm:pr-0
+    sm:text-[32px] z-20 bg-transparent
+}
+
+.dream-job-heart {
+    @apply absolute hidden sm:flex sm:w-[246px] sm:h-[246px] sm:bottom-[-114px] sm:left-[42px]
+}
+
+.dream-job-img {
+    @apply absolute sm:flex hidden w-80 h-80 right-[-76px] sm:w-[400px] sm:h-[400px] bottom-0 sm:right-0
+}
+
+.dream-job-img-cut {
+    @apply sm:hidden absolute w-[220px] h-[300px] right-[0] sm:w-[400px] sm:h-[400px] bottom-0 sm:right-0
+}
+
+.dream-job-button {
+    @apply h-[52px] px-8 bg-white rounded-[30px] justify-center items-center gap-2.5 inline-flex text-back text-base font-bold uppercase cursor-pointer
+}
+
+.career {
+    @apply flex flex-col gap-4 px-4 w-full sm:flex-row
+    sm:justify-between
+    lg:px-[260px]
+}
+
+.career_title {
+    @apply flex text-white text-2xl font-bold gap-2 uppercase sm:text-[64px] sm:leading-[80px]
+    sm:w-[520px] sm:flex-col sm:my-auto
+    lg:w-[700px]
+}
+
+.career_slider_container {
+    @apply flex flex-row w-full
+}
+
+.career_slider {
+    @apply flex gap-4 text-white flex-col sm:flex-row
+}
+
+.career_slider_block {
+    @apply font-['Arial'] flex bg-back_lite p-4 sm:p-8
+    w-full h-fit relative overflow-y-hidden sm:text-xl sm:h-full
+    lg:leading-[30px]
+}
+
+.career-img-a {
+    @apply absolute rotate-[-38.78deg] w-[201.31px] h-[270.23px] right-[-50px] top-[-80px]
+    sm:w-[383.86px] sm:h-[515.30px] sm:right-[-100px] sm:top-[-210px]
+}
+
+.career-img-x {
+    @apply absolute rotate-[15deg] w-[183.42px] h-[183.42px] right-[-30px]
+    bottom-[-60px] sm:w-[420px] sm:h-[420px] sm:bottom-[-120px] sm:right-[-90px]
+}
+
+.clients {
+    @apply flex flex-col px-4 gap-4
+}
+.items-wrap {
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 20px;
+}
+.items-wrap:before,
+.items-wrap:after {
+    height: 100%;
+    top: 0;
+    width: 10%;
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+.items-wrap:before {
+    left: 0;
+    background: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, 0) 100%
+    );
+}
+.items-wrap:after {
+    right: 0;
+    background: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 1) 100%
+    );
+}
+.items {
+    flex-shrink: 0;
+    display: flex;
+    gap: 60px;
+    counter-reset: item;
+    justify-content: space-around;
+    min-width: 100%;
+}
+.item {
+    flex: 0 0 auto;
+    height: 100px;
+    @media  (max-width: 1024px) {
+        height: 50px;
+    }
+    counter-increment: item;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: #fff;
+    margin: 10px 0;
+    transition: all 0.1s ease-in-out;
+}
+.item:hover {
+    transform: scale(1.15);
+}
+
+.item:before {
+    content: counter(item);
+}
+
+.marquee {
+    animation: scroll 65s linear infinite;
+}
+.reverce {
+    animation-direction: reverse;
+}
+.items-wrap:hover .marquee {
+    animation-play-state: paused;
+    @media (max-width: 1024px) {
+        animation-play-state: running;
+    }
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(calc(-100% - 20px));
+    }
+}
+
+.clients_title {
+    @apply text-white text-2xl font-bold uppercase sm:text-[32px] lg:px-[260px]
+}
+
+.clients_slider_container {
+    @apply flex flex-row overflow-y-hidden sm:overflow-y-visible w-full
+}
+
+.clients_slider {
+    @apply flex gap-4 text-white flex-row
+}
+
+.client_slider_block {
+    @apply w-32 h-16 bg-[#d9d9d9]
+}
+
+.products {
+    @apply px-4 flex flex-col items-start gap-4 relative lg:px-[260px]
+}
+
+.products_title {
+    @apply text-2xl font-bold uppercase text-white sm:text-[64px] sm:leading-[80px] sm:w-[750px]
+}
+
+.products_description {
+    @apply text-white text-base font-bold font-['Arial'] leading-normal sm:text-2xl sm:leading-9 sm:w-[750px]
+}
+
+.products_img {
+    @apply sm:absolute sm:w-[500px] sm:h-[500px] sm:bottom-0 sm:right-0
+}
+
+.write-to-us {
+    @apply px-4 flex-col justify-start gap-8 inline-flex lg:px-[260px]
+}
+
+.write-to-us-title {
+    @apply text-2xl font-bold font-['Unbounded'] uppercase text-white sm:text-[64px]
+}
+
+.write-to-us-footer {
+    @apply text-center text-white/50 text-2xl font-bold font-['Arial'] leading-9
+}
+
+.write-to-us-container {
+    @apply flex flex-col gap-4 items-center sm:flex-row
+}
+
+.write-to-us-title-text {
+    @apply sm:text-[32px] font-bold font-['Unbounded'] text-white uppercase text-2xl
+}
+
+.write-to-us-block {
+    @apply flex flex-col p-4 gap-4 bg-back_lite w-full items-center
+    justify-center
+    lg:p-8 lg:gap-[31px]
+}
+
+.write-to-us-block-title {
+    @apply text-center bg-back_lite
+}
+.contacts {
+    @apply h-12 px-8 bg-white rounded-[30px] justify-center items-center flex text-[#212121] text-base font-bold font-['Unbounded']
+    uppercase cursor-pointer
+    hover:text-white hover:bg-hover_button duration-300
+}
+.icon-block {
+    @apply w-fit h-12 px-8 bg-white rounded-[30px] justify-center items-center gap-2 inline-flex
+    hover:bg-hover_button duration-300 fill-hover_button hover:fill-white
+}

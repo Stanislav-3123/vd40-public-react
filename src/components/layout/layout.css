@@ -1,0 +1,53 @@
+.header {
+    @apply flex w-full h-[101px] sm:h-[168px] pt-4 pb-4 pl-4 sm:p-8
+    justify-start sm:w-full sm:justify-between
+    lg:max-w-[1920px] lg:pr-[301px] lg:pl-[320px]
+    items-center bg-back bg-opacity-20 gap-4 fixed top-0 z-40 sm:mx-auto
+}
+
+.header_dt_block {
+    @apply hidden sm:flex flex-row gap-4
+}
+
+.header_logo {
+    @apply sm:hidden h-[49.33px] w-[138.67px] p-[8.53px] bg-gradient-to-l from-logo_gradient_from to-logo_gradient_to
+    rounded-[26.67px] justify-center items-center gap-[2.67px] flex
+    text-[17.07px] font-black animate-rotate-x animate-once animate-duration-1000 animate-delay-300 animate-ease-linear animate-normal
+}
+
+.header_contacts_block {
+    @apply hidden sm:flex flex-row gap-[10px] h-full
+}
+
+.header_title {
+    @apply sm:hidden text-white text-base font-bold uppercase bg-opacity-0 bg-back_lite z-20
+    animate-fade animate-once animate-duration-1000 animate-delay-300 animate-ease-linear animate-normal
+}
+
+.header_logo_dt {
+    @apply h-20 w-52 p-[4.80px] bg-gradient-to-l from-logo_gradient_from to-logo_gradient_to rounded-[40px]
+    text-back text-[25.60px] font-black uppercase
+    justify-center items-center gap-1 sm:inline-flex hidden cursor-pointer
+    animate-rotate-x animate-once animate-duration-1000 animate-delay-300 animate-ease-linear animate-normal
+}
+
+.header_title_dt {
+    @apply sm:flex items-center hidden text-white text-xl font-bold  uppercase bg-transparent
+    animate-fade-left animate-once animate-duration-1000 animate-delay-300 animate-ease-linear animate-normal
+}
+
+.gradient {
+    background: rgb(2, 8, 31);
+    background: linear-gradient(180deg, rgba(2, 8, 31, 1) 0%, rgba(2, 8, 31, 0) 100%);
+}
+
+.header_contacts {
+    @apply h-12 px-8 bg-white rounded-[30px] justify-center items-center flex text-[#212121] text-base font-bold font-['Unbounded']
+    uppercase cursor-pointer
+    hover:text-white hover:bg-hover_button duration-300
+}
+
+.header_tg {
+    @apply flex cursor-pointer
+}
+
